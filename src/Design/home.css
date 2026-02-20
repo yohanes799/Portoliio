@@ -1,0 +1,90 @@
+.title-open {
+  text-align: center;
+  color: aliceblue;
+  font-size: 4em;
+  position: relative;
+}
+
+.profile {
+  width: 400px;
+  border-radius: 10%;
+}
+
+.wrapper {
+  position: relative;
+  align-items: center;
+  color: aliceblue;
+  margin-top: 50px;
+}
+
+.part-1 {
+  display: flex;
+  gap: 80px;
+  justify-content: center;
+}
+
+.description {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  padding: 10px;
+  margin: 10px;
+}
+
+.description > span {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.description > p {
+  font-size: 30px;
+}
+
+.button-wrapper {
+  background-color: aliceblue;
+  width: 50%;
+  height: 5vh;
+  border: none;
+  border-radius: 20px;
+  font-size: 1.5em;
+}
+
+.button-wrapper:hover {
+  background-color: cyan;
+  letter-spacing: 2px;
+}
+
+@media only screen and (max-width: 800px) {
+  .profile {
+    position: relative;
+    width: 400px;
+    height: 55vh;
+  }
+
+  .part-1 {
+    display: grid;
+    position: relative;
+    justify-items: center;
+  }
+
+  .description > span {
+    font-size: 20px;
+    text-align: justify;
+    text-shadow: 1px 1px 1px whitesmoke;
+  }
+
+  .description > p {
+    font-size: 15px;
+  }
+
+  .button-wrapper {
+    font-size: 20px;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .profile {
+    position: relative;
+    width: 400px;
+    height: 55vh;
+  }
+}

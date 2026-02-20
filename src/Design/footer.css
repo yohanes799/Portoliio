@@ -1,0 +1,93 @@
+.footer-component {
+  width: 100%;
+  padding: 0px 0px 0px 0px;
+  margin: 0px 0px 0px 0px;
+  background-color: rgb(40, 98, 153);
+  padding: 0px;
+  margin: 0px;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 700px;
+  position: relative;
+}
+
+.footer-componet-inside {
+  color: white;
+  margin-top: 70px;
+  position: relative;
+  display: flex;
+  padding: 0px;
+  gap: 20px;
+}
+
+.wrapper-footer-title {
+  width: 50%;
+}
+
+.wrapper-footer-title h1 {
+  font-size: 4em;
+  font-weight: bold;
+}
+
+.wrapper-footer-title p {
+  font-size: 2em;
+  text-align: justify;
+  letter-spacing: -1px;
+}
+
+.medsos {
+  display: flex;
+  width: 50%;
+  gap: 30px;
+}
+
+.wrapper-footer {
+  width: 50%;
+}
+
+.wrapper-footer img {
+  width: 100%;
+  background-image: none;
+}
+
+.medsosItem-1 a img,
+.medsosItem-2 img,
+.medsosItem-3 img {
+  width: 100%;
+  height: 60px;
+  border-radius: 10px 10px 10px 10px;
+}
+
+@media screen and (max-width: 800px) {
+  .wrapper-footer img {
+    width: 100%;
+    background-image: none;
+  }
+
+  .wrapper-footer-title h1 {
+    font-size: 3em;
+    font-weight: bold;
+  }
+
+  .wrapper-footer-title p {
+    font-size: 2em;
+    text-align: justify;
+    letter-spacing: -1px;
+  }
+
+  .footer-component {
+    height: 100%;
+  }
+
+  .medsos {
+    gap: 10px;
+  }
+
+  .medsosItem-1 a img,
+  .medsosItem-2 img,
+  .medsosItem-3 img {
+    width: 120%;
+    height: 50px;
+    border-radius: 10px 10px 10px 10px;
+  }
+}

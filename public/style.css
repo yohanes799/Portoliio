@@ -1,0 +1,36 @@
+:root {
+  --gradient: linear-gradient(
+    69.5deg,
+    rgb(37, 44, 55) 2.3%,
+    rgb(8, 70, 146) 97.6%
+  );
+}
+
+body {
+  height: 100%;
+  background-image: var(--gradient);
+  background-size: 200%;
+  animation: animates 5s infinite alternate;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  padding: 0px;
+  margin: 0px;
+}
+
+@keyframes animates {
+  0% {
+    background-position: left;
+  }
+
+  100% {
+    background-position: right;
+  }
+}
+
+.Ability {
+  color: aliceblue;
+  font-size: 3em;
+  font-weight: bold;
+  text-align: center;
+  padding-top: 30px;
+}

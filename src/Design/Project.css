@@ -1,0 +1,49 @@
+.cards-project {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+  border-radius: 10px;
+  background-color: rgb(148, 196, 247);
+  height: 450px;
+  padding: 10px;
+}
+
+.card-project {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: 300px 300px 300px 300px;
+  margin: 0px 100px;
+  gap: 10px;
+}
+
+.container-project {
+  padding: 2px 16px;
+  text-align: justify;
+  letter-spacing: -1px;
+}
+
+.info-language > img {
+  padding: 5px;
+}
+
+@media screen and (max-width: 1300px) {
+  .card-project {
+    grid-template-columns: 300px 300px;
+    gap: 40px;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .card-project {
+    grid-template-columns: 300px;
+    gap: 40px;
+  }
+  .app-title {
+    margin: 20px 0px;
+  }
+  .toggle-add {
+    justify-content: center;
+  }
+}

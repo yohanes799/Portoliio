@@ -1,0 +1,83 @@
+.myAbout {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.myAbout-inside {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.myAbout-inside-left {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.myAbout-inside-right {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.myAbout-inside-left img {
+  width: 80%;
+  height: 80%;
+  border-radius: 10px;
+}
+
+.myAbout-inside-right h1 {
+  font-size: 5em;
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
+  color: aliceblue;
+}
+
+.myAbout-inside-right h2 {
+  font-size: 2em;
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
+  color: aliceblue;
+}
+
+.myAbout-inside-right p {
+  font-size: 1.5em;
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
+  color: aliceblue;
+}
+
+@media (max-width: 768px) {
+  .myAbout-inside {
+    flex-direction: column;
+  }
+  .myAbout-inside-left {
+    width: 100%;
+    height: 50%;
+  }
+  .myAbout-inside-right {
+    width: 100%;
+    height: 50%;
+  }
+  .myAbout-inside-left img {
+    width: 70%;
+    height: 70%;
+  }
+  .myAbout-inside-right h1 {
+    font-size: 2em;
+  }
+  .myAbout-inside-right h2 {
+    font-size: 1em;
+  }
+  .myAbout-inside-right p {
+    font-size: 0.5em;
+  }
+}
